@@ -3,9 +3,15 @@ import gsap from 'gsap';
 import { ScrollTrigger} from "gsap/ScrollTrigger";
 import {SplitText} from "gsap/SplitText";
 gsap.registerPlugin(ScrollTrigger,SplitText);
+import Navbar from "./components/Navbar.jsx";
+import Hero from "./components/Hero.jsx";
 function App(props) {
     return (
-        <div className='text-2xl text-blue-500 flex-center h-[100vh]'>App</div>
+       <main>
+           <Navbar/>
+           <Hero/>
+           <div className='h-dvh bg-black'></div>
+       </main>
     );
 }
 
