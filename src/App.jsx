@@ -6,12 +6,14 @@ gsap.registerPlugin(ScrollTrigger,SplitText);
 import Navbar from "./Components/Navbar.jsx";
 import Hero from "./Components/Hero.jsx";
 import Cocktail from './Components/Cocktail.jsx';
+import About from './Components/About.jsx';
 function App(props) {
     return (
        <main>
            <Navbar/>
            <Hero/>
            <Cocktail/>
+           <About/>
        </main>
     );
 }
